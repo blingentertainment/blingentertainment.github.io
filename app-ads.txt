@@ -1,7 +1,5 @@
 OWNERDOMAIN=blingentertainment.github.io
 CONTACT=blingenter25@outlook.com
-MANAGERDOMAIN=premiumads.com
-INVENTORYPARTNERDOMAIN=premiumads.com
 
 152media.info, 152M1093, RESELLER
 152media.info, 152M1121, RESELLER
